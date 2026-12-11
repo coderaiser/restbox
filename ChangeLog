@@ -1,3 +1,11 @@
+2026.12.11, v5.0.2
+
+feature:
+- 60a228c restbox: pullout v6.1.0
+- eff6ffa restbox: pipe-io v5.1.0
+- 3469bbb restbox: eslint-plugin-putout v32.0.0
+- 208b49b restbox: @cloudcmd/dropbox v6.0.0
+
 2026.11.25, v5.0.1
 
 fix:
