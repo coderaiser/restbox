@@ -23,7 +23,7 @@
     "obug": "^3.0.0",
     "pipe-io": "^5.1.0",
     "ponse": "^8.0.2",
-    "pullout": "^5.0.1",
+    "pullout": "^6.1.0",
     "readbox": "^4.0.0",
     "router": "^2.0.0-alpha.1",
     "try-to-catch": "^4.1.0",
